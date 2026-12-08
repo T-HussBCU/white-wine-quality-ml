@@ -9,7 +9,7 @@ Licensed under CC BY 4.0: https://archive.ics.uci.edu/dataset/186/wine+quality
 
 ## How to run
 1. Open `wine_quality.ipynb` in Google Colab.
-2. Make sure `winequality-white.csv` is in the same folder.
+2. upload winequality-white.csv to MyDrive/CMP6202/datasets/ in Google Drive, or change DATA_PATH in cell 3 to wherever it's saved.
 3. Run all cells from top to bottom.
 
 ## Results
